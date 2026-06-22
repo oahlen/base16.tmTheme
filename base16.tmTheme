@@ -6,8 +6,6 @@
         <string>Oscar Ahlén</string>
         <key>name</key>
         <string>Base16</string>
-        <key>colorSpaceName</key>
-        <string>sRGB</string>
         <key>settings</key>
         <array>
             <dict>
@@ -506,7 +504,5 @@
                 </dict>
             </dict>
         </array>
-        <key>uuid</key>
-        <string>uuid</string>
     </dict>
 </plist>
